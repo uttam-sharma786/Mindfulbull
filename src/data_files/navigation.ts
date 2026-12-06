@@ -18,13 +18,12 @@ export type FooterSectionId = 'ecosystem' | 'company';
 export type FooterLinkId =
   | 'documentation'
   | 'tools'
-  | 'Consulting'
+  | 'consulting'
   | 'about'
   | 'blog'
   | 'careers'
   | 'customers'
-  | 'contact'
-  ;
+  | 'contact';
 
 export const footerSections: {
   id: FooterSectionId;
@@ -35,8 +34,8 @@ export const footerSections: {
     links: [
       { id: 'documentation', path: '/welcome-to-docs/' },
       { id: 'tools', path: '/products' },
-      { id: 'Consulting', path: '/Consulting' },
-      {id: 'blog', path: '/blog' },
+      { id: 'consulting', path: '/consulting' },
+      { id: 'blog', path: '/blog' },
     ],
   },
   {
@@ -54,7 +53,7 @@ export const footerSections: {
 export const socialLinks = {
   facebook: 'https://www.facebook.com/',
   x: 'https://twitter.com/',
-  github: 'https://github.com/mearashadowfax/ScrewFast',
+  github: 'https://github.com/uttam-sharma786/Mindfulbull',
   google: 'https://www.google.com/',
   slack: 'https://slack.com/',
 };

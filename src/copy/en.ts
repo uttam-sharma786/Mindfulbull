@@ -50,11 +50,12 @@ export const en = {
       links: {
         documentation: 'Documentation',
         tools: 'Tools & Equipment',
-        services: 'Construction Services',
+        consulting: 'Consulting',
         about: 'About us',
         blog: 'Blog',
         careers: 'Careers',
         customers: 'Customers',
+        contact: 'Contact',
       },
       hiringBadge: "We're hiring!",
       stayUpToDate: 'Stay up to date',

@@ -40,11 +40,12 @@ export const fr: Copy = {
       links: {
         documentation: 'Documentation',
         tools: 'Outils et Équipements',
-        services: 'Services de Construction',
+        consulting: 'Conseil',
         about: 'À propos de nous',
         blog: 'Blog',
         careers: 'Carrières',
         customers: 'Clients',
+        contact: 'Contact',
       },
       hiringBadge: 'On recrute !',
       stayUpToDate: 'Rester à jour',
