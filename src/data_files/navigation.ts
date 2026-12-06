@@ -18,11 +18,13 @@ export type FooterSectionId = 'ecosystem' | 'company';
 export type FooterLinkId =
   | 'documentation'
   | 'tools'
-  | 'services'
+  | 'Consulting'
   | 'about'
   | 'blog'
   | 'careers'
-  | 'customers';
+  | 'customers'
+  | 'contact'
+  ;
 
 export const footerSections: {
   id: FooterSectionId;
@@ -33,7 +35,8 @@ export const footerSections: {
     links: [
       { id: 'documentation', path: '/welcome-to-docs/' },
       { id: 'tools', path: '/products' },
-      { id: 'services', path: '/services' },
+      { id: 'Consulting', path: '/Consulting' },
+      {id: 'blog', path: '/blog' },
     ],
   },
   {
@@ -43,6 +46,7 @@ export const footerSections: {
       { id: 'blog', path: '/blog' },
       { id: 'careers', path: '#', badge: 'hiring' },
       { id: 'customers', path: '#' },
+      { id: 'contact', path: '/contact' },
     ],
   },
 ];

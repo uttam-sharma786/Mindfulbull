@@ -1,38 +1,44 @@
 {
   "title": "Simple, Transparent Pricing",
-  "subTitle": "Boost efficiency with ScrewFast's clear, value-driven plans.",
+  "subTitle": "Boost efficiency with MindfulBull's clear, value-driven plans.",
   "badge": "Best value",
   "thirdOption": "Enterprise Solutions?",
   "btnText": "Get a Custom Quote",
 
   "starterKit": {
-    "name": "Starter Kit",
-    "description": "Best option for DIY projects",
+    "name": "Course + Roadmap Review",
+    "description": "Best Course for Beginners",
     "price": "49",
     "cents": ".00",
-    "billingFrequency": "USD / monthly",
+    "billingFrequency": "USD / one-time",
     "features": [
-      "Key hardware tools",
-      "Access to guides & tutorials",
-      "Standard support"
+      "Full From Stuck to Hired course",
+      "Six-month latest engineering roadmap",
+      "Portfolio project guidance",
+      "Interview prep framework",
+      "Job-search strategy",
+      "Roadmap review so you focus on the right next steps"
     ],
-    "purchaseBtnTitle": "Get the Starter Kit",
+    "purchaseBtnTitle": "Start with the course",
     "purchaseLink": "#"
   },
 
   "professionalToolbox": {
-    "name": "Professional Toolbox",
-    "description": "Best for large scale uses",
+    "name": "Course + Group Cohort",
+    "description": "Best for long-term support and accountability",
     "price": "89",
     "cents": ".00",
-    "billingFrequency": "USD / monthly",
+    "billingFrequency": "USD / one-time",
     "features": [
-      "Premium tool selection",
-      "Priority support",
-      "Exclusive content & deals",
-      "Bulk order discounts"
+      "Everything in the course",
+      "Live group session every Saturday at 2 PM ET",
+      "Weekly implementation rhythm",
+      "Portfolio project feedback",
+      "Interview preparation",
+      "Job-search accountability",
+      "Peers working toward the same goal"
     ],
-    "purchaseBtnTitle": "Get the Professional Toolbox",
+    "purchaseBtnTitle": "Join the community & cohorts",
     "purchaseLink": "#"
   }
 }
