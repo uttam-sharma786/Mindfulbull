@@ -23,8 +23,7 @@ export type FooterLinkId =
   | 'blog'
   | 'careers'
   | 'customers'
-  | 'contact'
-  ;
+  | 'contact';
 
 export const footerSections: {
   id: FooterSectionId;
@@ -36,7 +35,7 @@ export const footerSections: {
       { id: 'documentation', path: '/welcome-to-docs/' },
       { id: 'tools', path: '/products' },
       { id: 'Consulting', path: '/Consulting' },
-      {id: 'blog', path: '/blog' },
+      { id: 'blog', path: '/blog' },
     ],
   },
   {
