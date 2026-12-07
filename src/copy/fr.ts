@@ -26,9 +26,9 @@ export const fr: Copy = {
 
   nav: {
     labels: {
-      home: 'Accueil',
+      home: 'Atelier',
       products: 'Produits',
-      services: 'Services',
+      services: 'Cours courts',
       blog: 'Blog',
       contact: 'Contact',
     },

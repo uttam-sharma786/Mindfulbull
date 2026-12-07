@@ -35,9 +35,9 @@ export const en = {
   nav: {
     /** Labels for `navLinks` in `@data/navigation`, keyed by id. */
     labels: {
-      home: 'Home',
+      home: 'Workshop',
       products: 'Products',
-      services: 'Services',
+      services: 'Short Courses',
       blog: 'Blog',
       contact: 'Contact',
     },
